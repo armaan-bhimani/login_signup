@@ -1,0 +1,121 @@
+/* login.css */
+.login {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; /* allow scroll if content grows */
+  align-items: center;
+  padding: 40px 20px;
+  background: #f5f6fa; /* soft white background */
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  overflow-y: auto;
+}
+
+.login > img {
+  width: 150px;
+  margin-bottom: 20px;
+}
+
+.login h2 {
+  font-size: 1.8rem;
+  margin-bottom: 5px;
+  color: #222;
+  text-align: center;
+}
+
+.login p {
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+  color: #666;
+  text-align: center;
+}
+
+.login form {
+  width: 100%;
+  max-width: 350px;
+  background: #fff;
+  padding: 25px 20px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.login form div {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ddd;
+  background: #fafafa;
+  border-radius: 8px;
+  padding: 10px 12px;
+  gap: 10px;
+  transition: border-color 0.2s ease;
+}
+
+.login form div:focus-within {
+  border-color: #007bff;
+}
+
+.login form div img {
+  width: 18px;
+  height: 18px;
+  opacity: 0.6;
+}
+
+.login form input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.forget-pass {
+  text-align: right;
+  font-size: 0.85rem;
+  color: #007bff;
+  cursor: pointer;
+  margin: -5px 0 10px;
+}
+
+.forget-pass:hover {
+  text-decoration: underline;
+}
+
+.login button {
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #fff;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.login button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(118, 75, 162, 0.3);
+}
+
+.login > p {
+  margin-top: 15px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.login > p span {
+  color: #007bff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.login > p span:hover {
+  color: #0056b3;
+}
